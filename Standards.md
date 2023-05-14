@@ -6,39 +6,14 @@ All inputs and outputs values are expressed in [international system of units](h
 
 Identifying rules are based on [NAIF ID codes](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/req/naif_ids.html#NAIF%20Object%20ID%20numbers)
 
-### Barycenters
-* 0           'SOLAR_SYSTEM_BARYCENTER'
-* 0           'SSB'
-* 0           'SOLAR SYSTEM BARYCENTER'
-* 1           'MERCURY_BARYCENTER'
-* 1           'MERCURY BARYCENTER'
-* 2           'VENUS_BARYCENTER'
-* 2           'VENUS BARYCENTER'
-* 3           'EARTH_BARYCENTER'
-* 3           'EMB'
-* 3           'EARTH MOON BARYCENTER'
-* 3           'EARTH-MOON BARYCENTER'
-* 3           'EARTH BARYCENTER'
-* 4           'MARS_BARYCENTER'
-* 4           'MARS BARYCENTER'
-* 5           'JUPITER_BARYCENTER'
-* 5           'JUPITER BARYCENTER'
-* 6           'SATURN_BARYCENTER'
-* 6           'SATURN BARYCENTER'
-* 7           'URANUS_BARYCENTER'
-* 7           'URANUS BARYCENTER'
-* 8           'NEPTUNE_BARYCENTER'
-* 8           'NEPTUNE BARYCENTER'
-* 9           'PLUTO_BARYCENTER'
-* 9           'PLUTO BARYCENTER'
-* 10          'SUN'
-
-### Planets and moons
-> Planet id = barycenter id * 100 + 99   
-> Ex. Earth id = 3 * 100 + 99 = 399
-
-> Moon id = barycenter id * 100 + n  : where n is the satellite number  
-> Ex. Moon id = 3 * 100 + 1 = 301
+### Solar system objects
+To simplify usage of the SDK the majority of known solar system objects have been embedded in the software here:
+* [Barycenters](https://github.com/IO-Aerospace-software-engineering/SDK.Net/blob/main/IO.SDK.Net/SolarSystemObjects/Barycenters.cs)
+* [Stars](https://github.com/IO-Aerospace-software-engineering/SDK.Net/blob/main/IO.SDK.Net/SolarSystemObjects/Stars.cs)
+* [Planet and moons](https://github.com/IO-Aerospace-software-engineering/SDK.Net/blob/main/IO.SDK.Net/SolarSystemObjects/PlanetsAndMoons.cs)
+* [Commets](https://github.com/IO-Aerospace-software-engineering/SDK.Net/blob/main/IO.SDK.Net/SolarSystemObjects/Comets.cs)
+* [Asteroids](https://github.com/IO-Aerospace-software-engineering/SDK.Net/blob/main/IO.SDK.Net/SolarSystemObjects/Asteroids.cs)
+* [Ground stations](https://github.com/IO-Aerospace-software-engineering/SDK.Net/blob/main/IO.SDK.Net/SolarSystemObjects/GroundStations.cs)
 
 ### Spacecrafts
 Spacecraft id must be a **negative number**.  
