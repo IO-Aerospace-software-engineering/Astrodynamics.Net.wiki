@@ -45,3 +45,4 @@ Console.WriteLine(epoch); //Expected output : 2000-01-01 12:00:00.000000 (TDB)
 
 
 ```
+You can find more advanced examples [here](https://github.com/IO-Aerospace-software-engineering/SDK.Net/wiki/Examples)
