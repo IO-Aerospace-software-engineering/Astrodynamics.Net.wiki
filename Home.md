@@ -1,7 +1,5 @@
 # IO.SDK.Net
 ## Presentation
-[![Continous integration](https://github.com/IO-Aerospace-software-engineering/SDK.Net/actions/workflows/ci.yml/badge.svg)](https://github.com/IO-Aerospace-software-engineering/SDK.Net/actions/workflows/ci.yml)
-[![Continous deployment](https://github.com/IO-Aerospace-software-engineering/SDK.Net/actions/workflows/cd.yml/badge.svg)](https://github.com/IO-Aerospace-software-engineering/SDK.Net/actions/workflows/cd.yml)
 
 IO.SDK.Net is the .Net connector to [IO.SDK native library](https://github.com/IO-Aerospace-software-engineering/SDK).
 
