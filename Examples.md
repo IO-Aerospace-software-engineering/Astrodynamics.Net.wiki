@@ -1,10 +1,8 @@
 ## Where to find examples
 
-To help you in your developments you can use unit tests as examples.
+To help you in your developments you can use unit tests as examples :
 
-You can find unit tests [here](https://github.com/IO-Aerospace-software-engineering/SDK.Net/blob/main/IO.SDK.Net.Tests/APITest.cs)
-
-in these tests, you will find the following examples
+In these tests, you will find the following examples
 * [Get spice version](https://github.com/IO-Aerospace-software-engineering/SDK.Net/blob/db0bef9d2f7859c367c1e61c18bc15d5a40eba06/IO.SDK.Net.Tests/APITest.cs#L18)
 
 * [Find launch windows](https://github.com/IO-Aerospace-software-engineering/SDK.Net/blob/db0bef9d2f7859c367c1e61c18bc15d5a40eba06/IO.SDK.Net.Tests/APITest.cs#L25)
