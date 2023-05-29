@@ -27,6 +27,9 @@ You can install it in your project with this command :
 dotnet add package IO.SDK.Net
 ```
 ## Quick start
+
+Here a quick example to show how to instantiate the connector and use it
+
 ```C#
 using IO.SDK.Net.DTO;
 
