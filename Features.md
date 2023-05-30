@@ -10,3 +10,4 @@ IO.SDK.Net allows .Net developers to call IO.SDK high level features :
 * Find time windows based on coordinate constraints
 * Find time windows based on illumination constraints
 * Find time windows when an object is in instrument field of view.
+* Frame transformation
