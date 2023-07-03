@@ -41,19 +41,20 @@ In these tests, you will find the following examples
 
 * [Allowed azimuth](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Surface/LaunchSiteTests.cs#L27)
 
+* [Finds launch windows](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Maneuvers/LaunchTests.cs#L49)
+
+* [Finds launch windows by day](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Maneuvers/LaunchTests.cs#L108)
+
 ## Celestial body
 * [Create celestial body with default orbital parameters (Epoch J2000, Ecliptic frame)](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L54)
 
 * [Create celestial body with given frame and epoch](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L38)
 
-* [Find celestial body occultation windows](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L77)
+* [Find time windows on occultation constraint](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L77)
 
+* [Find time windows on distance constraint](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L92)
 
-* [Find celestial body distance constraint windows](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L92)
-
-
-* [Find celestial body coordinate constraint windows](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L106)
-
+* [Find time windows on coordinate constraint](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L106)
 
 * [Find angular size from distance](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L121)
 
@@ -76,11 +77,11 @@ In these tests, you will find the following examples
 
 * [Update initial orbital paramters](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/SpacecraftTests.cs#L270)
 
-* [Find celestial body occultation windows](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L77)
+* [Find time windows on occultation constraint](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L77)
 
-* [Find celestial body distance constraint windows](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L92)
+* [Find time windows on distance constraint](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L92)
 
-* [Find celestial body coordinate constraint windows](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L106)
+* [Find time windows on coordinate constraint](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L106)
 
 * [Apogee height changing maneuver from given radius](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Maneuvers/ApogeeHeightManeuverTests.cs#L21)
 
