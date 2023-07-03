@@ -88,6 +88,3 @@ Console.WriteLine($"Velocity : {ephemeris.Velocity.ToString()}");
 ```
 
 You can find more advanced examples [here](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/wiki/Examples)
-
-## Documentation
-For more information you can read the [wiki](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/wiki)
