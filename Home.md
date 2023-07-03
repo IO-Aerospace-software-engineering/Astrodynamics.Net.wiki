@@ -1,7 +1,7 @@
 # IO.Astrodynamics.Net
 ## Presentation
 
-IO.Astrodynamics.Net is a .Net astrodynamics framework based on [IO.Astrodynamics native library](https://github.com/IO-Aerospace-software-engineering/SDK).
+IO.Astrodynamics.Net is a .Net astrodynamics framework based on [IO.Astrodynamics native library](https://github.com/IO-Aerospace-software-engineering/Astrodynamics).
 
 It allows .Net developers to call IO.Astrodynamics high level features :
 
