@@ -63,6 +63,7 @@ In these tests, you will find the following examples
 * [Get Angular separation](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L183)
 
 ## Spacecraft
+### Configure
 * [Create and configure spacecraft](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/SpacecraftTests.cs#L22)
 
 * [Add and configure fuel tank](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/SpacecraftTests.cs#L134)
@@ -77,12 +78,14 @@ In these tests, you will find the following examples
 
 * [Update initial orbital paramters](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/SpacecraftTests.cs#L270)
 
+### Evaluate constraints
 * [Find time windows on occultation constraint](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L77)
 
 * [Find time windows on distance constraint](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L92)
 
 * [Find time windows on coordinate constraint](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L106)
 
+### Maneuvers
 * [Apogee height changing maneuver from given radius](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Maneuvers/ApogeeHeightManeuverTests.cs#L21)
 
 * [Apogee height changing maneuver from given orbit](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Maneuvers/ApogeeHeightManeuverTests.cs#L35)
@@ -101,6 +104,7 @@ In these tests, you will find the following examples
 
 * [Plane alignment](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Maneuvers/PlaneAlignmentManeuverTests.cs#L19)
 
+### Attitudes
 * [Instrument pointing toward object](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Maneuvers/InstrumentPointingAttitudeTests.cs#L23)
 
 * [Prograde attitude](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Maneuvers/ProgradeAttitudeTests.cs#L22)
