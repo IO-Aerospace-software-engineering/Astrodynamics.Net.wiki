@@ -3,36 +3,44 @@
 To help you in your developments you can use unit tests as examples :
 
 In these tests, you will find the following examples
-* [Get spice version](https://github.com/IO-Aerospace-software-engineering/SDK.Net/blob/db0bef9d2f7859c367c1e61c18bc15d5a40eba06/IO.SDK.Net.Tests/APITest.cs#L18)
 
-* [Find launch windows](https://github.com/IO-Aerospace-software-engineering/SDK.Net/blob/db0bef9d2f7859c367c1e61c18bc15d5a40eba06/IO.SDK.Net.Tests/APITest.cs#L25)
+## Celestial body
+* [Create celestial body with default orbital parameters (Epoch J2000, Ecliptic frame)](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L54)
 
-* [Reach targeted orbit](https://github.com/IO-Aerospace-software-engineering/SDK.Net/blob/db0bef9d2f7859c367c1e61c18bc15d5a40eba06/IO.SDK.Net.Tests/APITest.cs#L74)
+* [Create celestial body with given frame and epoch](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L38)
 
-* [Convert TDB seconds from J2000 to string](https://github.com/IO-Aerospace-software-engineering/SDK.Net/blob/db0bef9d2f7859c367c1e61c18bc15d5a40eba06/IO.SDK.Net.Tests/APITest.cs#L233)
+* [Find celestial body occultation windows](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L77)
 
-* [Convert UTC seconds from J2000 to string](https://github.com/IO-Aerospace-software-engineering/SDK.Net/blob/db0bef9d2f7859c367c1e61c18bc15d5a40eba06/IO.SDK.Net.Tests/APITest.cs#L249)
 
-* [Find windows satisfying distance constraint](https://github.com/IO-Aerospace-software-engineering/SDK.Net/blob/db0bef9d2f7859c367c1e61c18bc15d5a40eba06/IO.SDK.Net.Tests/APITest.cs#L262)
+* [Find celestial body distance constraint windows](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L92)
 
-* [Find windows satisfying occultation constraint](https://github.com/IO-Aerospace-software-engineering/SDK.Net/blob/db0bef9d2f7859c367c1e61c18bc15d5a40eba06/IO.SDK.Net.Tests/APITest.cs#L282)
 
-* [Find windows satisfying coordinate constraint](https://github.com/IO-Aerospace-software-engineering/SDK.Net/blob/db0bef9d2f7859c367c1e61c18bc15d5a40eba06/IO.SDK.Net.Tests/APITest.cs#302)
+* [Find celestial body coordinate constraint windows](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L106)
 
-* [Find windows satisfying illumination constraint](https://github.com/IO-Aerospace-software-engineering/SDK.Net/blob/db0bef9d2f7859c367c1e61c18bc15d5a40eba06/IO.SDK.Net.Tests/APITest.cs#L323)
 
-* [Find windows satisfying "in field of view" constraint](https://github.com/IO-Aerospace-software-engineering/SDK.Net/blob/db0bef9d2f7859c367c1e61c18bc15d5a40eba06/IO.SDK.Net.Tests/APITest.cs#L346)
+* [Find celestial body coordinate constraint windows](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L106)
 
-* [Read ephemeris kernel](https://github.com/IO-Aerospace-software-engineering/SDK.Net/blob/db0bef9d2f7859c367c1e61c18bc15d5a40eba06/IO.SDK.Net.Tests/APITest.cs#L397)
 
-* [Read orientation kernel](https://github.com/IO-Aerospace-software-engineering/SDK.Net/blob/db0bef9d2f7859c367c1e61c18bc15d5a40eba06/IO.SDK.Net.Tests/APITest.cs#L422)
+* [Find angular size from distance](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L121)
 
-* [Convert TDB seconds ellapsed from J2000 to UTC](https://github.com/IO-Aerospace-software-engineering/SDK.Net/blob/db0bef9d2f7859c367c1e61c18bc15d5a40eba06/IO.SDK.Net.Tests/APITest.cs#L483)
+* [Get ephemeris](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L163)
 
-* [Convert UTC seconds ellapsed from J2000 to TDB](https://github.com/IO-Aerospace-software-engineering/SDK.Net/blob/db0bef9d2f7859c367c1e61c18bc15d5a40eba06/IO.SDK.Net.Tests/APITest.cs#L494)
+* [Get Angular separation](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L183)
 
-* [Write kernel ephemeris file](https://github.com/IO-Aerospace-software-engineering/SDK.Net/blob/db0bef9d2f7859c367c1e61c18bc15d5a40eba06/IO.SDK.Net.Tests/APITest.cs#L505)
+## Spacecraft
+* [Create and configure spacecraft](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/SpacecraftTests.cs#L22)
 
-* [Get celestial body information](https://github.com/IO-Aerospace-software-engineering/SDK.Net/blob/db0bef9d2f7859c367c1e61c18bc15d5a40eba06/IO.SDK.Net.Tests/APITest.cs#L553)
+* [Add and configure fuel tank](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/SpacecraftTests.cs#L134)
 
-* [Frame transformation](https://github.com/IO-Aerospace-software-engineering/SDK.Net/blob/db0bef9d2f7859c367c1e61c18bc15d5a40eba06/IO.SDK.Net.Tests/APITest.cs#L576)
+* [Add and configure engine](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/SpacecraftTests.cs#L105)
+
+* [Add and configure payload](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/SpacecraftTests.cs#L148)
+
+* [Add and configure instrument](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/SpacecraftTests.cs#L162)
+
+* [Link spacecrafts](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/SpacecraftTests.cs#L223)
+
+* [Update initial orbital paramters](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/SpacecraftTests.cs#L270)
+
+## Scenario and propagation
+* [Create and propagate scenario](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Mission/ScenarioTests.cs#L58)
