@@ -7,6 +7,5 @@ To extend or update capabilities you can download new kernels from previous link
 Then you can load recursively these data file with this command :
 
 ```C#
-API api = new API();
-api.LoadKernels("MyData/SolarSystem");
+API.Instance.LoadKernels(new DirectoryInfo("/home/spacer/Sources/SDK.Net/IO.Astrodynamics.Tests/Data/SolarSystem"));
 ```
