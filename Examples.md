@@ -18,9 +18,6 @@ In these tests, you will find the following examples
 * [Find celestial body coordinate constraint windows](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L106)
 
 
-* [Find celestial body coordinate constraint windows](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L106)
-
-
 * [Find angular size from distance](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L121)
 
 * [Get ephemeris](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L163)
@@ -41,6 +38,32 @@ In these tests, you will find the following examples
 * [Link spacecrafts](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/SpacecraftTests.cs#L223)
 
 * [Update initial orbital paramters](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/SpacecraftTests.cs#L270)
+
+* [Find celestial body occultation windows](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L77)
+
+
+* [Find celestial body distance constraint windows](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L92)
+
+
+* [Find celestial body coordinate constraint windows](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L106)
+
+* [Apogee height changing maneuver from given radius](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Maneuvers/ApogeeHeightManeuverTests.cs#L21)
+
+* [Apogee height changing maneuver from given orbit](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Maneuvers/ApogeeHeightManeuverTests.cs#L35)
+
+* [Apsidal alignment maneuver](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Maneuvers/ApsidalAlignmentManeuevrTests.cs#L19)
+
+* [Combined maneuver from given perigee radius and inclination](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Maneuvers/CombinedManeuverTest.cs#L21)
+
+* [Combined maneuver from given orbit](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Maneuvers/CombinedManeuverTest.cs#L36)
+
+* [Perigee height changing maneuver from given perigee radius](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Maneuvers/PerigeeHeightManeuverTests.cs#L20)
+
+* [Perigee height changing maneuver from given orbit](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Maneuvers/PerigeeHeightManeuverTests.cs#L34)
+
+*[Phasing maneuver](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Maneuvers/PhasingManeuverTests.cs#L19)
+
+*[Plane alignment](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Maneuvers/PlaneAlignmentManeuverTests.cs#L19)
 
 ## Scenario and propagation
 * [Create and propagate scenario](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Mission/ScenarioTests.cs#L58)
