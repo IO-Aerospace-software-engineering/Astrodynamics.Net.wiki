@@ -25,7 +25,7 @@ In these tests, you will find the following examples
 
 * [To Keplerian](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/OrbitalParameters/StateVectorTests.cs#L349)
 
-* [To equatorial](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/OrbitalParameters/StateVectorTests.cs#L359);
+* [To equatorial](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/OrbitalParameters/StateVectorTests.cs#L359)
 
 * [To equinoctial](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/OrbitalParameters/EquinoctialElementsTests.cs#L34)
 
@@ -36,9 +36,9 @@ In these tests, you will find the following examples
 
 * [To state vector](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/OrbitalParameters/KeplerianElementsTests.cs#L84)
 
-* [To equatorial](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/OrbitalParameters/StateVectorTests.cs#L359);
+* [To equatorial](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/OrbitalParameters/StateVectorTests.cs#L359)
 
-* [To equinoctial](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/OrbitalParameters/EquinoctialElementsTests.cs#L34);
+* [To equinoctial](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/OrbitalParameters/EquinoctialElementsTests.cs#L34)
 
 
 ### Equinoctial elements
