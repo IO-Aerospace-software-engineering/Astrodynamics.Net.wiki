@@ -9,6 +9,16 @@ In these tests, you will find the following examples
 
 * [Convert to TDB from local](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Time/DateTimeTest.cs#L23)
 
+* [Convert to UTC from local](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Time/DateTimeTest.cs#L28)
+
+* [Convert to UTC from TDB](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Time/DateTimeTest.cs#L35)
+
+* [Seconds elapsed from J2000](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Time/DateTimeTest.cs#L46)
+
+* [Create datetime from seconds elapsed from J2000](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Time/DateTimeTest.cs#L54)
+
+* [Display formatted datetime](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Time/DateTimeTest.cs#L62)
+
 ## Celestial body
 * [Create celestial body with default orbital parameters (Epoch J2000, Ecliptic frame)](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L54)
 
