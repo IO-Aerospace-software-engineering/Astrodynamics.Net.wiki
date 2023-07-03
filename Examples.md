@@ -4,6 +4,11 @@ To help you in your developments you can use unit tests as examples :
 
 In these tests, you will find the following examples
 
+## Time
+* [Convert to TDB from UTC](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Time/DateTimeTest.cs#L10)
+
+* [Convert to TDB from local](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Time/DateTimeTest.cs#L23)
+
 ## Celestial body
 * [Create celestial body with default orbital parameters (Epoch J2000, Ecliptic frame)](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L54)
 
@@ -41,9 +46,7 @@ In these tests, you will find the following examples
 
 * [Find celestial body occultation windows](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L77)
 
-
 * [Find celestial body distance constraint windows](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L92)
-
 
 * [Find celestial body coordinate constraint windows](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L106)
 
@@ -61,9 +64,19 @@ In these tests, you will find the following examples
 
 * [Perigee height changing maneuver from given orbit](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Maneuvers/PerigeeHeightManeuverTests.cs#L34)
 
-*[Phasing maneuver](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Maneuvers/PhasingManeuverTests.cs#L19)
+* [Phasing maneuver](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Maneuvers/PhasingManeuverTests.cs#L19)
 
-*[Plane alignment](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Maneuvers/PlaneAlignmentManeuverTests.cs#L19)
+* [Plane alignment](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Maneuvers/PlaneAlignmentManeuverTests.cs#L19)
+
+* [Instrument pointing toward object](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Maneuvers/InstrumentPointingAttitudeTests.cs#L23)
+
+* [Prograde attitude](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Maneuvers/ProgradeAttitudeTests.cs#L22)
+
+* [Retrograde attitude](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Maneuvers/RetorgradeAttitudeTests.cs#L22)
+
+* [Zenithattitude](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Maneuvers/ZenithAttitudeTests.cs#L21)
+
+* [Nadir](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/APITest.cs#L555)
 
 ## Scenario and propagation
 * [Create and propagate scenario](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Mission/ScenarioTests.cs#L58)
