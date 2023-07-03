@@ -11,9 +11,9 @@ To simplify usage of the SDK the majority of known solar system objects have bee
 * [Barycenters](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics/SolarSystemObjects/Barycenters.cs)
 * [Stars](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics/SolarSystemObjects/Stars.cs)
 * [Planet and moons](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics/SolarSystemObjects/PlanetsAndMoons.cs)
-* [Commets](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics/SolarSystemObjects/Comets.cs)
+* [Comets](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics/SolarSystemObjects/Comets.cs)
 * [Asteroids](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics/SolarSystemObjects/Asteroids.cs)
-* [Ground stations](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics/SolarSystemObjects/GroundStations.cs))
+* [Ground stations](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics/SolarSystemObjects/GroundStations.cs)
 
 ### Spacecrafts
 Spacecraft id must be a **negative number**.  
