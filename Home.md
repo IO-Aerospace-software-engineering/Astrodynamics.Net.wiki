@@ -11,7 +11,6 @@ It allows .Net developers to call IO.Astrodynamics high level features :
   * Two lines elements
   * Equinoctial
   * Keplerian elements
-  * Two lines elements
 * Compute and convert coordinates system
   * Equatorial
   * Horizontal
