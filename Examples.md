@@ -50,6 +50,29 @@ In these tests, you will find the following examples
 
 * [To equinoctial](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/OrbitalParameters/EquinoctialElementsTests.cs#L34)
 
+## Coordinates
+### Equatorial
+
+[Create](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Coordinates/EquatorialTests.cs#L21)
+
+[Create from state vector](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Coordinates/EquatorialTests.cs#L30)
+
+### Planetodetic
+
+[Create](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Coordinates/PlanetodeticTests.cs#L16)
+
+
+[Convert to planetocentric](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Coordinates/PlanetodeticTests.cs#L25)
+
+### Planetocentric
+[Create](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Coordinates/PlanetocentricTests.cs#L17)
+
+[Convert to cartesian](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Coordinates/PlanetocentricTests.cs#L26)
+
+[Convert to planetodetic](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Coordinates/PlanetocentricTests.cs#L234)
+
+[Get radius](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Coordinates/PlanetocentricTests.cs#L43)
+
 ## Surface site
 * [Create site](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Surface/SiteTests.cs#L87)
 
