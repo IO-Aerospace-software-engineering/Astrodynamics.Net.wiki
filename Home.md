@@ -50,7 +50,7 @@ This framework provides the following features :
   * Zenith
 * Surface site on any celestial body
 * Evaluate launch opportunities
-* Use or convert different time referential (TDB, UTC, Local)
+* Use or convert different time referential (Calendar, Julian, seconds from J2000, TDB, UTC, Local)
 * Get celestial body information based on Naif kernels
 * Find time windows based on distance constraints from spacecraft, celestial body or ground site
 * Find time windows based on occultation constraints from spacecraft, celestial body or ground site
