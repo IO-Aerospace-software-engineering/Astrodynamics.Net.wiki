@@ -99,7 +99,7 @@ In these tests, you will find the following examples
 
 * [Finds launch windows by day](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Maneuvers/LaunchTests.cs#L108)
 
-## Celestial body
+## Celestial body (Sun, planets, satellites, asteroids)
 * [Create celestial body with default orbital parameters (Epoch J2000, Ecliptic frame)](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L54)
 
 * [Create celestial body with given frame and epoch](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L38)
