@@ -20,8 +20,8 @@ This framework provides the following features :
   * Planetodentric
 * Frame transformation
   * ICRF / J2000
-  * Ecliptic_J2000
-  * Ecliptic_B1950
+  * Ecliptic J2000
+  * Ecliptic B1950
   * Galactic
   * B1950
   * FK4
