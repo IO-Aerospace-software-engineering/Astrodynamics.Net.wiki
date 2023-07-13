@@ -117,6 +117,7 @@ In these tests, you will find the following examples
 * [Get Angular separation](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/CelestialBodyTests.cs#L183)
 
 ## Star
+* **Same celestial bodies functionalities**
 * [Get equatorial coordinates at given epoch](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/StarTests.cs#L42)
 
 * [Get declination sigma](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Body/StarTests.cs#L59)
