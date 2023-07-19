@@ -1,5 +1,5 @@
 IO.SDK.Net allows .Net developers to call IO.SDK high level features :
-* Load [JPL Spice kernels](https://naif.jpl.nasa.gov/naif/data.html)
+* Work with [JPL Spice kernels](https://naif.jpl.nasa.gov/naif/data.html) and stars
 * Compute and convert orbital parameters
   * State vector
   * Two lines elements
@@ -8,12 +8,16 @@ IO.SDK.Net allows .Net developers to call IO.SDK high level features :
 * Compute and convert coordinates system
   * Equatorial
   * Horizontal
-  * Geodetic
+  * Planetodetic
+  * Planetodentric
 * Frame transformation
-  * ICRF
-  * Ecliptic
-  * Body fixed frames
-  * ITRF93 (High accuracy earth fixed frame)
+  * ICRF / J2000
+  * Ecliptic J2000
+  * Ecliptic B1950
+  * Galactic
+  * B1950
+  * FK4
+  * Body fixed frames and ITRF93 (High accuracy earth fixed frame)
 * Configure spacecraft
   * Clock
   * Fuel tank
@@ -38,7 +42,7 @@ IO.SDK.Net allows .Net developers to call IO.SDK high level features :
   * Zenith
 * Surface site on any celestial body
 * Evaluate launch opportunities
-* Use or convert different time referential (TDB, UTC, Local)
+* Use or convert different time referential (Calendar, Julian, seconds from J2000, TDB, UTC, Local)
 * Get celestial body information based on Naif kernels
 * Find time windows based on distance constraints from spacecraft, celestial body or ground site
 * Find time windows based on occultation constraints from spacecraft, celestial body or ground site
@@ -51,3 +55,4 @@ IO.SDK.Net allows .Net developers to call IO.SDK high level features :
   * Matrix
   * Quaternion
   * Lagrange interpolation
+* ...
