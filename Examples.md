@@ -1,8 +1,4 @@
-## Where to find examples
-
-To help you in your developments you can use unit tests as examples :
-
-In these tests, you will find the following examples
+Some examples of main features based on unit tests
 
 ## Time
 * [Convert to TDB from UTC](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Time/DateTimeTest.cs#L10)
