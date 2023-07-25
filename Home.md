@@ -1,13 +1,14 @@
 # IO.Astrodynamics.Net
 ## Presentation
 
-IO.Astrodynamics.Net is a .Net astrodynamics framework based on [IO.Astrodynamics native library](https://github.com/IO-Aerospace-software-engineering/Astrodynamics) and get the best of both worlds :
+IO.Astrodynamics.Net is a .Net astrodynamics framework based on cspice toolkit(N 67) developped by the JPL and [IO.Astrodynamics native library](https://github.com/IO-Aerospace-software-engineering/Astrodynamics), it provides the best of both worlds :
 
 C++ Velocity + .Net productivity = ❤️
 
 This framework provides the following features :
 
 * Work with [JPL Spice kernels](https://naif.jpl.nasa.gov/naif/data.html) and stars
+* Export simulation to [Cosmographia](https://naif.jpl.nasa.gov/naif/cosmographia.html)
 * Compute and convert orbital parameters
   * State vector
   * Two lines elements
