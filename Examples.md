@@ -79,9 +79,9 @@ Some examples of main features based on unit tests
 
 * [Horizontal coordinate to given body](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Surface/SiteTests.cs#L39)
 
-* [Get ephemeris](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Surface/SiteTests.cs#L107)
+* [Get ephemeris to given body](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Surface/SiteTests.cs#L107)
 
-* [Angular separation](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Surface/SiteTests.cs#L147)
+* [Angular separation to given bodies](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Surface/SiteTests.cs#L147)
 
 * [Find time windows on distance constraint](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Surface/SiteTests.cs#L159)
 
