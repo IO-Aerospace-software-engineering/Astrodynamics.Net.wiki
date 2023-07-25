@@ -1,5 +1,7 @@
-IO.SDK.Net allows .Net developers to call IO.SDK high level features :
+This framework provides the following features :
+
 * Work with [JPL Spice kernels](https://naif.jpl.nasa.gov/naif/data.html) and stars
+* Export simulation to [Cosmographia](https://naif.jpl.nasa.gov/naif/cosmographia.html)
 * Compute and convert orbital parameters
   * State vector
   * Two lines elements
