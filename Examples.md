@@ -178,5 +178,7 @@ Some examples of main features based on unit tests
 
 * [Nadir](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/APITest.cs#L555)
 
-## Scenario and propagation
+## Scenario and simulation
 * [Create and propagate scenario](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Mission/ScenarioTests.cs#L58)
+
+* [Export to Cosmographia](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Cosmographia/ExporterTests.cs#L46)
