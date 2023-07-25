@@ -19,6 +19,11 @@ In these tests, you will find the following examples
 
 * [Display formatted datetime](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Time/DateTimeTest.cs#L62)
 
+
+* [Convert from Julian date](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Time/DateTimeTest.cs#L106)
+
+* [Convert to Julian date](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/Time/DateTimeTest.cs#L92)
+
 ## Orbital parameters
 ### State vector
 * [Create](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/blob/main/IO.Astrodynamics.Tests/OrbitalParameters/StateVectorTests.cs#L20)
