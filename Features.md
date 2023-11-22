@@ -32,6 +32,7 @@ This framework provides the following features :
 * Spacecraft propagator
   * Impulsive maneuvers
   * Fuel balance
+  * Oblateness perturbation
 * Impulse maneuvers :
   * Apogee height
   * Perigee height
