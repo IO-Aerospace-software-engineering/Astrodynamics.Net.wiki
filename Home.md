@@ -10,19 +10,19 @@ This framework provides the following features :
 * Work with [JPL Spice kernels](https://naif.jpl.nasa.gov/naif/data.html) and stars
 * Export simulation to [Cosmographia](https://naif.jpl.nasa.gov/naif/cosmographia.html)
 * Use the Framework through CLI (Command line interface)
- * Propagate small body and visualize it with Cosmographia
- * Sub observer point
- * Angular separation
- * Orientation
- * Orbital parameters converter
- * Frame converter
- * Time converter
- * Celestial body information
- * Find time windows from coordinate constraint
- * Find time windows from distance constraint
- * Find time windows from occultation constraint
- * Find time windows from field of view constraint
- * Find time windows from illumination constraint
+  * Propagate small body and visualize it with Cosmographia
+  * Sub observer point
+  * Angular separation
+  * Orientation
+  * Orbital parameters converter
+  * Frame converter
+  * Time converter
+  * Celestial body information
+  * Find time windows from coordinate constraint
+  * Find time windows from distance constraint
+  * Find time windows from occultation constraint
+  * Find time windows from field of view constraint
+  * Find time windows from illumination constraint
 * PDS Archive management
   * Generate archive from object
   * Generate object from archive
