@@ -143,4 +143,4 @@ You can find more advanced examples [here](https://github.com/IO-Aerospace-softw
 For more information you can read the [wiki](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/wiki)
 
 # IO.Astrodynamics CLI (Command line interface)
-Documentation here
+Documentation [here](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/wiki/CLI-(Command-Line-Interface))
