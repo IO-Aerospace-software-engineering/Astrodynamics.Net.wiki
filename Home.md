@@ -113,6 +113,8 @@ dotnet add package IO.Astrodynamics
 ```
 dotnet tool install --global IO.Astrodynamics.CLI
 ```
+Mode documentation about CLI [here](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/wiki/CLI-(Command-Line-Interface))
+
 ## Quick start
 ```C#
 //LET'S GO !
@@ -142,5 +144,3 @@ You can find more advanced examples [here](https://github.com/IO-Aerospace-softw
 ## Documentation
 For more information you can read the [wiki](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/wiki)
 
-# IO.Astrodynamics CLI (Command line interface)
-Documentation [here](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/wiki/CLI-(Command-Line-Interface))
