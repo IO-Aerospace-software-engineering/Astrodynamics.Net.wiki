@@ -125,3 +125,6 @@ You can find more advanced examples [here](https://github.com/IO-Aerospace-softw
 
 ## Documentation
 For more information you can read the [wiki](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/wiki)
+
+# IO.Astrodynamics CLI (Command line interface)
+
