@@ -1,7 +1,5 @@
 # CLI (Command Line Interface)
 
-## Introduction
-
 ## Get started
 
 ### Installation
