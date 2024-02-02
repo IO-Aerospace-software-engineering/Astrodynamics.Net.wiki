@@ -9,10 +9,20 @@ This framework provides the following features :
 
 * Work with [JPL Spice kernels](https://naif.jpl.nasa.gov/naif/data.html) and stars
 * Export simulation to [Cosmographia](https://naif.jpl.nasa.gov/naif/cosmographia.html)
+* Use the Framework through CLI (Command line interface)
 * PDS Archive management
   * Generate archive from object
   * Generate object from archive
   * Validate archive from Xml schemas
+* Spacecraft propagator
+  * Impulsive maneuvers
+  * Oblateness perturbation
+  * Fuel balance
+* Small body propagator
+  * Geopotentials model (Earth only)
+  * Simplified atmospheric drag(Earth and Mars only)
+  * Solar radiation pressure
+  * N-body perturbation
 * Compute and convert orbital parameters
   * State vector
   * Two lines elements
@@ -36,10 +46,6 @@ This framework provides the following features :
   * Fuel tank
   * Engines
   * Instrument
-* Spacecraft propagator
-  * Impulsive maneuvers
-  * Oblateness perturbation
-  * Fuel balance
 * Impulse maneuvers :
   * Apogee height
   * Perigee height
