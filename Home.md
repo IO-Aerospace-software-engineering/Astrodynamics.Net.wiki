@@ -103,11 +103,15 @@ API.Instance.LoadKernels(new DirectoryInfo("<your path containing data>"));
 
 When you use the propagation functionalities, you will have to provide an output path to reuse, if necessary, the data generated in another software.
 
-## Installation
+## Installation - Framework
 This package is hosted by Nuget [here](https://www.nuget.org/packages/IO.Astrodynamics/).
 You can install it in your project with this command :
 ```
 dotnet add package IO.Astrodynamics
+```
+## Installation - CLI
+```
+dotnet tool install --global IO.Astrodynamics.CLI
 ```
 ## Quick start
 ```C#
@@ -139,4 +143,4 @@ You can find more advanced examples [here](https://github.com/IO-Aerospace-softw
 For more information you can read the [wiki](https://github.com/IO-Aerospace-software-engineering/Astrodynamics.Net/wiki)
 
 # IO.Astrodynamics CLI (Command line interface)
-
+Documentation here
