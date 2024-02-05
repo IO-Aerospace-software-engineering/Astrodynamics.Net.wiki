@@ -29,10 +29,15 @@ This framework provides the following features :
   * Fuel tank
   * Engines
   * Instrument
+* Small body propagator
+  * Earth gravitational model (EGM08)
+  * Atmospheric drag
+  * Solar radiation pressure
+  * N-body perturbation 
 * Spacecraft propagator
   * Impulsive maneuvers
   * Fuel balance
-  * Oblateness perturbation
+  * N-body and oblateness perturbation
 * Impulse maneuvers :
   * Apogee height
   * Perigee height
@@ -62,4 +67,5 @@ This framework provides the following features :
   * Matrix
   * Quaternion
   * Lagrange interpolation
+  * Legendre polynomials
 * ...
