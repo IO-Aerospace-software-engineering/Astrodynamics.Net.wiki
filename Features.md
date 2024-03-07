@@ -6,6 +6,18 @@ This framework provides the following features :
   * Generate archive from object
   * Generate object from archive
   * Validate archive from Xml schemas
+* Spacecraft propagator
+  * Geopotentials model (Earth only)
+  * Simplified atmospheric model (Earth and Mars only)
+  * Solar radiation pressure
+  * N-body perturbation
+  * Impulsive maneuvers
+  * Fuel balance
+* Small body propagator
+  * Geopotentials model (Earth only)
+  * Simplified atmospheric model (Earth and Mars only)
+  * Solar radiation pressure
+  * N-body perturbation
 * Compute and convert orbital parameters
   * State vector
   * Two lines elements
@@ -29,15 +41,6 @@ This framework provides the following features :
   * Fuel tank
   * Engines
   * Instrument
-* Small body propagator
-  * Earth gravitational model (EGM08)
-  * Atmospheric drag
-  * Solar radiation pressure
-  * N-body perturbation 
-* Spacecraft propagator
-  * Impulsive maneuvers
-  * Fuel balance
-  * N-body and oblateness perturbation
 * Impulse maneuvers :
   * Apogee height
   * Perigee height
@@ -67,5 +70,18 @@ This framework provides the following features :
   * Matrix
   * Quaternion
   * Lagrange interpolation
-  * Legendre polynomials
-* ...
+* Use the Framework through CLI (Command line interface)
+  * Propagate small body and visualize it with Cosmographia
+  * Sub observer point
+  * Angular separation
+  * Orientation
+  * Orbital parameters converter
+  * Frame converter
+  * Time converter
+  * Celestial body information
+  * Find time windows from coordinate constraint
+  * Find time windows from distance constraint
+  * Find time windows from occultation constraint
+  * Find time windows from field of view constraint
+  * Find time windows from illumination constraint
+
